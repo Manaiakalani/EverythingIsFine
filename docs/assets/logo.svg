@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Everything Is Fine logo">
+<rect width="96" height="96" rx="22" fill="#3A1E14"/>
+<defs><linearGradient id="f" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF4A1C"/><stop offset="1" stop-color="#FFB02E"/></linearGradient></defs>
+<path d="M48 10 C52 24 66 30 66 48 C66 52 64 56 62 58 C70 52 74 46 72 38 C84 50 86 66 78 76 C70 88 26 88 18 76 C10 64 16 48 28 40 C28 48 32 52 36 54 C32 40 40 22 48 10Z" fill="url(#f)"/>
+<path d="M48 44 C52 52 58 54 58 62 C58 70 38 70 38 62 C38 56 46 52 48 44Z" fill="#FFE27A"/>
+<path d="M36 68 h22 v8 a6 6 0 0 1-6 6 h-10 a6 6 0 0 1-6-6z M58 70 h4 a4 4 0 0 1 0 8 h-4" fill="#F5E8D2" transform="translate(0 -6)"/>
+</svg>

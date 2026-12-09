@@ -272,15 +272,21 @@ document.addEventListener('DOMContentLoaded', () => {
     
     document.body.appendChild(loadingText);
     
-    // Remove loading text after image loads
+    // Remove loading text 1 second after the image loads or fails, including when it finished before this ran
     const img = document.getElementById('mainImage');
-    img.onload = () => {
+    const removeLoadingText = () => {
         setTimeout(() => {
             if (loadingText.parentNode) {
                 loadingText.parentNode.removeChild(loadingText);
             }
         }, 1000);
     };
+    if (!img || img.complete) {
+        removeLoadingText();
+    } else {
+        img.addEventListener('load', removeLoadingText, { once: true });
+        img.addEventListener('error', removeLoadingText, { once: true });
+    }
 });
 
 // Add touch support for mobile
